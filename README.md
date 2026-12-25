@@ -3,7 +3,7 @@
 A Streamlit-based school administration application for managing students,
 attendance, examinations, and reports.
 
-Repository: https://github.com/Sarmistha11-Nayak/SchoolSys
+LINK: https://schoolsyss.streamlit.app/
 
 ## Features
 
